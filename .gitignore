@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+agents/*/output/*
+!agents/*/output/.gitkeep
+agents/*/approval/*
+agents/*/logs/*
+.venv/
